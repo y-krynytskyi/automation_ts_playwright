@@ -1,0 +1,23 @@
+{
+  "name": "automation_ts_playwright",
+  "version": "1.0.0",
+  "description": "Implementation of testing framework using JS/TS and playwright",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/y-krynytskyi/automation_ts_playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/y-krynytskyi/automation_ts_playwright/issues"
+  },
+  "homepage": "https://github.com/y-krynytskyi/automation_ts_playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  }
+}
